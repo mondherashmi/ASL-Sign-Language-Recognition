@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+users.db
+*.db
+dataset/
+.env
+.ipynb_checkpoints/
+
+ASL_Sign_Language_Project/

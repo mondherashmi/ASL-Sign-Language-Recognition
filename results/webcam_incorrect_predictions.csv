@@ -1,0 +1,10 @@
+Target Sign,Attempt,Predicted Sign,Confidence,Correct
+1,2,Z,87.48,False
+2,6,K,68.92,False
+6,3,4,96.3,False
+D,9,Q,71.52,False
+J,3,7,64.75,False
+K,1,V,55.13,False
+O,1,C,88.19,False
+O,9,C,99.66,False
+Q,6,M,98.93,False
